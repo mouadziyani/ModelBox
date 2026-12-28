@@ -1,0 +1,182 @@
+{
+  "models": [
+    {
+      "id": "1",
+      "name": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "type": "Polyvalent",
+      "description": "Le grand modèle d’Anthropic pour les tâches longues : analyse de documents, agents et code complexe.",
+      "contextWindow": 1000000,
+      "inputPrice": 4.0,
+      "outputPrice": 20.0,
+      "releaseDate": "2026-09-22",
+      "status": "Actif"
+    },
+    {
+      "id": "2",
+      "name": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "type": "Polyvalent",
+      "description": "Un modèle généraliste d’OpenAI, avec un contexte assez large pour avaler un gros dépôt de code.",
+      "contextWindow": 1050000,
+      "inputPrice": 2.0,
+      "outputPrice": 10.0,
+      "releaseDate": "2026-11-17",
+      "status": "Actif"
+    },
+    {
+      "id": "3",
+      "name": "Claude Haiku 4.5",
+      "provider": "Anthropic",
+      "type": "Rapide",
+      "description": "Le petit format d’Anthropic. Il répond vite et convient aux chats, au tri et aux tâches répétées.",
+      "contextWindow": 200000,
+      "inputPrice": 1.0,
+      "outputPrice": 5.0,
+      "releaseDate": "2025-10-15",
+      "status": "Actif"
+    },
+    {
+      "id": "4",
+      "name": "Gemini 4 Argon",
+      "provider": "Google",
+      "type": "Polyvalent",
+      "description": "Un modèle haut de gamme de Google, pensé pour travailler sur de très longs contenus.",
+      "contextWindow": 1050000,
+      "inputPrice": 4.0,
+      "outputPrice": 20.0,
+      "releaseDate": "2026-10-13",
+      "status": "Actif"
+    },
+    {
+      "id": "5",
+      "name": "Mistral Large 4",
+      "provider": "Mistral AI",
+      "type": "Polyvalent",
+      "description": "Le grand modèle de l’éditeur français, avec un prix de sortie très bas pour sa catégorie.",
+      "contextWindow": 1050000,
+      "inputPrice": 0.7,
+      "outputPrice": 2.1,
+      "releaseDate": "2026-10-29",
+      "status": "Actif"
+    },
+    {
+      "id": "6",
+      "name": "DeepSeek V4 Pro",
+      "provider": "DeepSeek",
+      "type": "Polyvalent",
+      "description": "Le modèle Pro de DeepSeek : grand contexte et tarif modéré, en entrée comme en sortie.",
+      "contextWindow": 1050000,
+      "inputPrice": 1.32,
+      "outputPrice": 3.96,
+      "releaseDate": "2026-08-13",
+      "status": "Actif"
+    },
+    {
+      "id": "7",
+      "name": "Llama 4 Scout",
+      "provider": "Meta",
+      "type": "Open weights",
+      "description": "Un modèle de Meta aux poids ouverts, parmi les moins chers du catalogue.",
+      "contextWindow": 328000,
+      "inputPrice": 0.08,
+      "outputPrice": 0.3,
+      "releaseDate": "2025-04-05",
+      "status": "Actif"
+    },
+    {
+      "id": "8",
+      "name": "GPT-5.4 Nano",
+      "provider": "OpenAI",
+      "type": "Rapide",
+      "description": "Le plus petit de la famille GPT-5.4, pour les gros volumes de requêtes simples.",
+      "contextWindow": 400000,
+      "inputPrice": 0.2,
+      "outputPrice": 1.25,
+      "releaseDate": "2026-03-17",
+      "status": "Actif"
+    },
+    {
+      "id": "9",
+      "name": "Gemma 4 31B",
+      "provider": "Google",
+      "type": "Open weights",
+      "description": "Le modèle aux poids ouverts de Google, avec 31 milliards de paramètres.",
+      "contextWindow": 262000,
+      "inputPrice": 0.13,
+      "outputPrice": 0.38,
+      "releaseDate": "2026-04-02",
+      "status": "Actif"
+    },
+    {
+      "id": "10",
+      "name": "Devstral 2",
+      "provider": "Mistral AI",
+      "type": "Code",
+      "description": "Le spécialiste du code chez Mistral AI : lire un projet, corriger un bug, écrire des tests.",
+      "contextWindow": 262000,
+      "inputPrice": 0.4,
+      "outputPrice": 2.0,
+      "releaseDate": "2025-12-09",
+      "status": "Actif"
+    },
+    {
+      "id": "11",
+      "name": "Grok 4.1 Fast",
+      "provider": "xAI",
+      "type": "Rapide",
+      "description": "Le plus grand contexte du catalogue. Ce modèle est retiré : il reste ici pour comparaison.",
+      "contextWindow": 2000000,
+      "inputPrice": 0.2,
+      "outputPrice": 0.5,
+      "releaseDate": "2025-11-19",
+      "status": "Retiré"
+    },
+    {
+      "id": "12",
+      "name": "Command A",
+      "provider": "Cohere",
+      "type": "Polyvalent",
+      "description": "Un modèle de Cohere destiné aux entreprises : recherche documentaire et usage d’outils.",
+      "contextWindow": 256000,
+      "inputPrice": 2.5,
+      "outputPrice": 10.0,
+      "releaseDate": "2025-03-13",
+      "status": "Actif"
+    }
+  ],
+  "providers": [
+    {
+      "id": "1",
+      "name": "Anthropic"
+    },
+    {
+      "id": "2",
+      "name": "Cohere"
+    },
+    {
+      "id": "3",
+      "name": "DeepSeek"
+    },
+    {
+      "id": "4",
+      "name": "Google"
+    },
+    {
+      "id": "5",
+      "name": "Meta"
+    },
+    {
+      "id": "6",
+      "name": "Mistral AI"
+    },
+    {
+      "id": "7",
+      "name": "OpenAI"
+    },
+    {
+      "id": "8",
+      "name": "xAI"
+    }
+  ]
+}
