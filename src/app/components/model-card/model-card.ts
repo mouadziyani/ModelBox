@@ -1,6 +1,7 @@
-import { Component, input } from '@angular/core';
+import { Component, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Model } from '../../models/model';
+import { Comparaison } from '../../services/comparaison';
 
 @Component({
   selector: 'app-model-card',
@@ -9,5 +10,6 @@ import { Model } from '../../models/model';
   styleUrl: './model-card.css',
 })
 export class ModelCard {
+  compare = inject(Comparaison)
   model = input.required<Model>()
 }
