@@ -5,8 +5,12 @@
     <a class="l" routerLink="/comparateur" routerLinkActive="actif">
       <span class="f">Comparateur</span>
       <span class="v">Comparer</span>
-      <span class="dots" aria-hidden="true"><i class="on m1"></i><i class="on m5"></i><i class="on m3"></i></span>
-      <span class="nb">3/3</span>
+      <span class="dots" aria-hidden="true">
+        @for (m of compare.selection(); track m.id) {
+        <i [class]="'on m' + m.id"></i>
+        }
+      </span>
+      <span class="nb">{{ compare.count() }}/3</span>
     </a>
   </div>
 </nav>
