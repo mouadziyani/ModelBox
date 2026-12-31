@@ -1,1 +1,5 @@
-<p>model-list works!</p>
+<ul class="grid">
+  @for (m of models(); track m.id) {
+    <li><app-model-card [model]="m" /></li>
+  }
+</ul>
