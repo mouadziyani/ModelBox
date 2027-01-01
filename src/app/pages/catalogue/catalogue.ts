@@ -18,15 +18,20 @@ export class Catalogue {
   search = signal('')
   provider = signal('');
 
+  error = signal(false);
+
   constructor() {
-    this.api.getModels().subscribe((data) => this.models.set(data));
+    this.api.getModels().subscribe({
+      next: (data) => this.models.set(data),
+      error: () => this.error.set(true),
+    });
   }
 
   filter = computed(() => {
     const text = this.search().trim().toLowerCase();
     return this.models().filter(m => {
-    return (this.provider() === '' || m.provider === this.provider()) &&
-      (m.name.toLowerCase().includes(text) || m.provider.toLowerCase().includes(text))
+      return (this.provider() === '' || m.provider === this.provider()) &&
+        (m.name.toLowerCase().includes(text) || m.provider.toLowerCase().includes(text))
     })
   })
 }
