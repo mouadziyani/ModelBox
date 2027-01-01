@@ -2,14 +2,20 @@
   <!-- recherche -->
   <label for="q">
     Rechercher
-    <input id="q" type="search" placeholder="Nom ou fournisseur" autocomplete="off" />
+    <input
+      #q
+      id="q"
+      type="search"
+      placeholder="Nom ou fournisseur"
+      autocomplete="off"
+      (input)="searchChange.emit(q.value)"
+    />
   </label>
- 
-  <!-- filtre par fournisseur -->
+
   <label for="prov">
     Fournisseur
-    <select id="prov">
-      <option>Tous</option>
+    <select #p id="prov" (change)="providerChange.emit(p.value)">
+      <option value="">Tous</option>
       <option>Anthropic</option>
       <option>Cohere</option>
       <option>DeepSeek</option>
@@ -20,16 +26,4 @@
       <option>xAI</option>
     </select>
   </label>
- 
-  <!-- tri -->
-  <label for="sort">
-    Trier par
-    <select id="sort">
-      <option>Numéro</option>
-      <option>Prix</option>
-      <option>Contexte</option>
-      <option>Date</option>
-    </select>
-  </label>
 </div>
- 
