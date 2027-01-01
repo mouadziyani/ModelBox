@@ -1,1 +1,35 @@
-<p>comparateur works!</p>
+<section id="comparateur">
+  <div class="w ch">
+    <h1>Comparateur</h1>
+    <p>{{ compare.count() }} modèle(s) sur 3</p>
+  </div>
+
+  @if (compare.count() === 0) {
+    <div class="w">
+      <p>Aucun modèle sélectionné. Choisis jusqu’à 3 modèles dans le catalogue.</p>
+      <a class="btn k" routerLink="/">Voir le catalogue</a>
+    </div>
+  } @else {
+    <div class="cols">
+      @for (m of compare.selection(); track m.id) {
+        <section [class]="'col m' + m.id" [style.--i]="$index">
+          <div class="o">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" [srcset]="'images/forme-' + m.id + '-fixe.webp'" />
+              <img [src]="'images/forme-' + m.id + '.webp'" alt="" width="480" height="480" />
+            </picture>
+          </div>
+          <h2><a [routerLink]="['/models', m.id]">{{ m.name }}</a></h2>
+
+          <div class="r"><span>Fournisseur</span><b>{{ m.provider }}</b></div>
+          <div class="r"><span>Contexte</span><b>{{ m.contextWindow }}</b></div>
+          <div class="r"><span>Entrée / 1M</span><b>{{ m.inputPrice }} $</b></div>
+          <div class="r"><span>Sortie / 1M</span><b>{{ m.outputPrice }} $</b></div>
+          <div class="r"><span>Status</span><b>{{ m.status }} $</b></div>
+
+          <button type="button" class="btn" (click)="compare.toggle(m)">Retirer</button>
+        </section>
+      }
+    </div>
+  }
+</section>
