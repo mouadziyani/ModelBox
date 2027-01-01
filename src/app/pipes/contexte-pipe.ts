@@ -4,7 +4,7 @@ import { Pipe, PipeTransform } from '@angular/core';
   name: 'contexte',
 })
 export class ContextePipe implements PipeTransform {
-  transform(value: number): string { 
-    return value / 1000 + 'K token'
+  transform(value: number): string {
+    return Math.round(value / 1000) + 'K tokens';
   }
 }
