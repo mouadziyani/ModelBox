@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { FilterBar } from '../../components/filter-bar/filter-bar';
 import { ModelList } from '../../components/model-list/model-list';
 import { ModelApi } from '../../services/model-api';
@@ -6,7 +6,7 @@ import { Model } from '../../models/model';
 
 @Component({
   selector: 'app-catalogue',
-  imports: [FilterBar , ModelList],
+  imports: [FilterBar, ModelList],
   templateUrl: './catalogue.html',
   styleUrl: './catalogue.css',
 })
@@ -15,7 +15,18 @@ export class Catalogue {
 
   models = signal<Model[]>([])
 
-  constructor(){
-    this.api.getModels().subscribe((data)=>this.models.set(data));
+  search = signal('')
+  provider = signal('');
+
+  constructor() {
+    this.api.getModels().subscribe((data) => this.models.set(data));
   }
+
+  filter = computed(() => {
+    const text = this.search().trim().toLowerCase();
+    return this.models().filter(m => {
+    return (this.provider() === '' || m.provider === this.provider()) &&
+      (m.name.toLowerCase().includes(text) || m.provider.toLowerCase().includes(text))
+    })
+  })
 }
