@@ -1053,3 +1053,4 @@ app-navbar, app-catalogue, app-filter-bar, app-model-list, app-model-card, app-m
 .grid li { display: grid; }
 .page.st { display: grid; }
 nav a.l.actif { background: var(--ink); color: #fff; }
+#comparateur { display: flex; flex-direction: column; } 
