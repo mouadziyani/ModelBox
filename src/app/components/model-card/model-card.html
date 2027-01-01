@@ -12,15 +12,15 @@
     <dl>
         <div>
             <dt>Contexte</dt>
-            <dd>{{model().contextWindow}}</dd>
+            <dd>{{model().contextWindow | contexte}}</dd>
         </div>
         <div>
             <dt>Entrée</dt>
-            <dd>{{model().inputPrice}}</dd>
+            <dd>{{model().inputPrice | currency : 'USD'}}</dd>
         </div>
         <div>
             <dt>Sortie</dt>
-            <dd>{{model().outputPrice}}</dd>
+            <dd>{{model().outputPrice | currency : 'USD'}}</dd>
         </div>
     </dl>
 
