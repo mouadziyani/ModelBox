@@ -1,0 +1,10 @@
+import { Pipe, PipeTransform } from '@angular/core';
+
+@Pipe({
+  name: 'contexte',
+})
+export class ContextePipe implements PipeTransform {
+  transform(value: number): string { 
+    return value / 1000 + 'K token'
+  }
+}
