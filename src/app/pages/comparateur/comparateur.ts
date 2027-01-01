@@ -1,9 +1,13 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import { Comparaison } from '../../services/comparaison';
 
 @Component({
   selector: 'app-comparateur',
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './comparateur.html',
   styleUrl: './comparateur.css',
 })
-export class Comparateur {}
+export class Comparateur {
+  compare = inject(Comparaison);
+}
