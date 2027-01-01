@@ -1,45 +1,415 @@
 <div class="page" id="catalogue">
 
-<!-- ===== 1. première page : les 12 formes 3D ===== -->
-<section class="stage" aria-label="Modèles à la une">
-<!-- le bouton radio coché = le modèle au centre -->
-<input class="sr" type="radio" name="une" id="une-1" aria-label="Claude Opus 5.5" checked />
-<input class="sr" type="radio" name="une" id="une-2" aria-label="GPT-6.2 Sol" />
-<input class="sr" type="radio" name="une" id="une-3" aria-label="Claude Haiku 4.5" />
-<input class="sr" type="radio" name="une" id="une-4" aria-label="Gemini 4 Argon" />
-<input class="sr" type="radio" name="une" id="une-5" aria-label="Mistral Large 4" />
-<input class="sr" type="radio" name="une" id="une-6" aria-label="DeepSeek V4 Pro" />
-<input class="sr" type="radio" name="une" id="une-7" aria-label="Llama 4 Scout" />
-<input class="sr" type="radio" name="une" id="une-8" aria-label="GPT-5.4 Nano" />
-<input class="sr" type="radio" name="une" id="une-9" aria-label="Gemma 4 31B" />
-<input class="sr" type="radio" name="une" id="une-10" aria-label="Devstral 2" />
-<input class="sr" type="radio" name="une" id="une-11" aria-label="Grok 4.1 Fast" />
-<input class="sr" type="radio" name="une" id="une-12" aria-label="Command A" />
-<div class="orbes" aria-hidden="true"><label class="orbe" for="une-1" style="--i: 0"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/forme-1-fixe.webp" /><img src="images/forme-1.webp" alt="" width="480" height="480" /></picture></label><label class="orbe" for="une-2" style="--i: 1"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/forme-2-fixe.webp" /><img src="images/forme-2.webp" alt="" width="480" height="480" /></picture></label><label class="orbe" for="une-3" style="--i: 2"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/forme-3-fixe.webp" /><img src="images/forme-3.webp" alt="" width="480" height="480" /></picture></label><label class="orbe" for="une-4" style="--i: 3"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/forme-4-fixe.webp" /><img src="images/forme-4.webp" alt="" width="480" height="480" /></picture></label><label class="orbe" for="une-5" style="--i: 4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/forme-5-fixe.webp" /><img src="images/forme-5.webp" alt="" width="480" height="480" /></picture></label><label class="orbe" for="une-6" style="--i: 5"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/forme-6-fixe.webp" /><img src="images/forme-6.webp" alt="" width="480" height="480" /></picture></label><label class="orbe" for="une-7" style="--i: 6"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/forme-7-fixe.webp" /><img src="images/forme-7.webp" alt="" width="480" height="480" /></picture></label><label class="orbe" for="une-8" style="--i: 7"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/forme-8-fixe.webp" /><img src="images/forme-8.webp" alt="" width="480" height="480" /></picture></label><label class="orbe" for="une-9" style="--i: 8"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/forme-9-fixe.webp" /><img src="images/forme-9.webp" alt="" width="480" height="480" /></picture></label><label class="orbe" for="une-10" style="--i: 9"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/forme-10-fixe.webp" /><img src="images/forme-10.webp" alt="" width="480" height="480" /></picture></label><label class="orbe" for="une-11" style="--i: 10"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/forme-11-fixe.webp" /><img src="images/forme-11.webp" alt="" width="480" height="480" /></picture></label><label class="orbe" for="une-12" style="--i: 11"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/forme-12-fixe.webp" /><img src="images/forme-12.webp" alt="" width="480" height="480" /></picture></label></div>
-<article class="une m1"><h2 style="--n: 8.6">Claude Opus 5.5</h2><div class="info"><dl><div><dt>Fournisseur</dt><dd>Anthropic</dd></div><div><dt>Contexte</dt><dd>1M</dd></div><div><dt>Entrée</dt><dd>4,00&nbsp;$</dd></div><div><dt>Sortie</dt><dd>20,00&nbsp;$</dd></div></dl><div class="b"><label class="btn rnd" for="une-12" title="Modèle précédent">←</label><label class="btn rnd" for="une-2" title="Modèle suivant">→</label><a class="btn k" href="#fiche-1">Voir la fiche</a><button type="button" class="btn">Comparer</button></div></div></article>
-<article class="une m2"><h2 style="--n: 6">GPT-6.2 Sol</h2><div class="info"><dl><div><dt>Fournisseur</dt><dd>OpenAI</dd></div><div><dt>Contexte</dt><dd>1,05M</dd></div><div><dt>Entrée</dt><dd>2,00&nbsp;$</dd></div><div><dt>Sortie</dt><dd>10,00&nbsp;$</dd></div></dl><div class="b"><label class="btn rnd" for="une-1" title="Modèle précédent">←</label><label class="btn rnd" for="une-3" title="Modèle suivant">→</label><a class="btn k" href="#fiche-2">Voir la fiche</a><button type="button" class="btn">Comparer</button></div></div></article>
-<article class="une m3"><h2 style="--n: 8.9">Claude Haiku 4.5</h2><div class="info"><dl><div><dt>Fournisseur</dt><dd>Anthropic</dd></div><div><dt>Contexte</dt><dd>200K</dd></div><div><dt>Entrée</dt><dd>1,00&nbsp;$</dd></div><div><dt>Sortie</dt><dd>5,00&nbsp;$</dd></div></dl><div class="b"><label class="btn rnd" for="une-2" title="Modèle précédent">←</label><label class="btn rnd" for="une-4" title="Modèle suivant">→</label><a class="btn k" href="#fiche-3">Voir la fiche</a><button type="button" class="btn">Comparer</button></div></div></article>
-<article class="une m4"><h2 style="--n: 8.4">Gemini 4 Argon</h2><div class="info"><dl><div><dt>Fournisseur</dt><dd>Google</dd></div><div><dt>Contexte</dt><dd>1,05M</dd></div><div><dt>Entrée</dt><dd>4,00&nbsp;$</dd></div><div><dt>Sortie</dt><dd>20,00&nbsp;$</dd></div></dl><div class="b"><label class="btn rnd" for="une-3" title="Modèle précédent">←</label><label class="btn rnd" for="une-5" title="Modèle suivant">→</label><a class="btn k" href="#fiche-4">Voir la fiche</a><button type="button" class="btn">Comparer</button></div></div></article>
-<article class="une m5"><h2 style="--n: 8.6">Mistral Large 4</h2><div class="info"><dl><div><dt>Fournisseur</dt><dd>Mistral AI</dd></div><div><dt>Contexte</dt><dd>1,05M</dd></div><div><dt>Entrée</dt><dd>0,70&nbsp;$</dd></div><div><dt>Sortie</dt><dd>2,10&nbsp;$</dd></div></dl><div class="b"><label class="btn rnd" for="une-4" title="Modèle précédent">←</label><label class="btn rnd" for="une-6" title="Modèle suivant">→</label><a class="btn k" href="#fiche-5">Voir la fiche</a><button type="button" class="btn">Comparer</button></div></div></article>
-<article class="une m6"><h2 style="--n: 9.4">DeepSeek V4 Pro</h2><div class="info"><dl><div><dt>Fournisseur</dt><dd>DeepSeek</dd></div><div><dt>Contexte</dt><dd>1,05M</dd></div><div><dt>Entrée</dt><dd>1,32&nbsp;$</dd></div><div><dt>Sortie</dt><dd>3,96&nbsp;$</dd></div></dl><div class="b"><label class="btn rnd" for="une-5" title="Modèle précédent">←</label><label class="btn rnd" for="une-7" title="Modèle suivant">→</label><a class="btn k" href="#fiche-6">Voir la fiche</a><button type="button" class="btn">Comparer</button></div></div></article>
-<article class="une m7"><h2 style="--n: 7.7">Llama 4 Scout</h2><div class="info"><dl><div><dt>Fournisseur</dt><dd>Meta</dd></div><div><dt>Contexte</dt><dd>328K</dd></div><div><dt>Entrée</dt><dd>0,08&nbsp;$</dd></div><div><dt>Sortie</dt><dd>0,30&nbsp;$</dd></div></dl><div class="b"><label class="btn rnd" for="une-6" title="Modèle précédent">←</label><label class="btn rnd" for="une-8" title="Modèle suivant">→</label><a class="btn k" href="#fiche-7">Voir la fiche</a><button type="button" class="btn">Comparer</button></div></div></article>
-<article class="une m8"><h2 style="--n: 7.1">GPT-5.4 Nano</h2><div class="info"><dl><div><dt>Fournisseur</dt><dd>OpenAI</dd></div><div><dt>Contexte</dt><dd>400K</dd></div><div><dt>Entrée</dt><dd>0,20&nbsp;$</dd></div><div><dt>Sortie</dt><dd>1,25&nbsp;$</dd></div></dl><div class="b"><label class="btn rnd" for="une-7" title="Modèle précédent">←</label><label class="btn rnd" for="une-9" title="Modèle suivant">→</label><a class="btn k" href="#fiche-8">Voir la fiche</a><button type="button" class="btn">Comparer</button></div></div></article>
-<article class="une m9"><h2 style="--n: 7.3">Gemma 4 31B</h2><div class="info"><dl><div><dt>Fournisseur</dt><dd>Google</dd></div><div><dt>Contexte</dt><dd>262K</dd></div><div><dt>Entrée</dt><dd>0,13&nbsp;$</dd></div><div><dt>Sortie</dt><dd>0,38&nbsp;$</dd></div></dl><div class="b"><label class="btn rnd" for="une-8" title="Modèle précédent">←</label><label class="btn rnd" for="une-10" title="Modèle suivant">→</label><a class="btn k" href="#fiche-9">Voir la fiche</a><button type="button" class="btn">Comparer</button></div></div></article>
-<article class="une m10"><h2 style="--n: 5.8">Devstral 2</h2><div class="info"><dl><div><dt>Fournisseur</dt><dd>Mistral AI</dd></div><div><dt>Contexte</dt><dd>262K</dd></div><div><dt>Entrée</dt><dd>0,40&nbsp;$</dd></div><div><dt>Sortie</dt><dd>2,00&nbsp;$</dd></div></dl><div class="b"><label class="btn rnd" for="une-9" title="Modèle précédent">←</label><label class="btn rnd" for="une-11" title="Modèle suivant">→</label><a class="btn k" href="#fiche-10">Voir la fiche</a><button type="button" class="btn">Comparer</button></div></div></article>
-<article class="une m11"><h2 style="--n: 7.2">Grok 4.1 Fast</h2><div class="info"><dl><div><dt>Fournisseur</dt><dd>xAI</dd></div><div><dt>Contexte</dt><dd>2M</dd></div><div><dt>Entrée</dt><dd>0,20&nbsp;$</dd></div><div><dt>Sortie</dt><dd>0,50&nbsp;$</dd></div></dl><div class="b"><label class="btn rnd" for="une-10" title="Modèle précédent">←</label><label class="btn rnd" for="une-12" title="Modèle suivant">→</label><a class="btn k" href="#fiche-11">Voir la fiche</a><button type="button" class="btn">Comparer</button></div></div></article>
-<article class="une m12"><h2 style="--n: 6.5">Command A</h2><div class="info"><dl><div><dt>Fournisseur</dt><dd>Cohere</dd></div><div><dt>Contexte</dt><dd>256K</dd></div><div><dt>Entrée</dt><dd>2,50&nbsp;$</dd></div><div><dt>Sortie</dt><dd>10,00&nbsp;$</dd></div></dl><div class="b"><label class="btn rnd" for="une-11" title="Modèle précédent">←</label><label class="btn rnd" for="une-1" title="Modèle suivant">→</label><a class="btn k" href="#fiche-12">Voir la fiche</a><button type="button" class="btn">Comparer</button></div></div></article>
-<div class="pg" aria-hidden="true"><label class="m1" for="une-1" title="Claude Opus 5.5"></label><label class="m2" for="une-2" title="GPT-6.2 Sol"></label><label class="m3" for="une-3" title="Claude Haiku 4.5"></label><label class="m4" for="une-4" title="Gemini 4 Argon"></label><label class="m5" for="une-5" title="Mistral Large 4"></label><label class="m6" for="une-6" title="DeepSeek V4 Pro"></label><label class="m7" for="une-7" title="Llama 4 Scout"></label><label class="m8" for="une-8" title="GPT-5.4 Nano"></label><label class="m9" for="une-9" title="Gemma 4 31B"></label><label class="m10" for="une-10" title="Devstral 2"></label><label class="m11" for="une-11" title="Grok 4.1 Fast"></label><label class="m12" for="une-12" title="Command A"></label></div>
-</section>
+  <!-- ===== 1. première page : les 12 formes 3D ===== -->
+  <section class="stage" aria-label="Modèles à la une">
+    <!-- le bouton radio coché = le modèle au centre -->
+    <input class="sr" type="radio" name="une" id="une-1" aria-label="Claude Opus 5.5" checked />
+    <input class="sr" type="radio" name="une" id="une-2" aria-label="GPT-6.2 Sol" />
+    <input class="sr" type="radio" name="une" id="une-3" aria-label="Claude Haiku 4.5" />
+    <input class="sr" type="radio" name="une" id="une-4" aria-label="Gemini 4 Argon" />
+    <input class="sr" type="radio" name="une" id="une-5" aria-label="Mistral Large 4" />
+    <input class="sr" type="radio" name="une" id="une-6" aria-label="DeepSeek V4 Pro" />
+    <input class="sr" type="radio" name="une" id="une-7" aria-label="Llama 4 Scout" />
+    <input class="sr" type="radio" name="une" id="une-8" aria-label="GPT-5.4 Nano" />
+    <input class="sr" type="radio" name="une" id="une-9" aria-label="Gemma 4 31B" />
+    <input class="sr" type="radio" name="une" id="une-10" aria-label="Devstral 2" />
+    <input class="sr" type="radio" name="une" id="une-11" aria-label="Grok 4.1 Fast" />
+    <input class="sr" type="radio" name="une" id="une-12" aria-label="Command A" />
+    <div class="orbes" aria-hidden="true"><label class="orbe" for="une-1" style="--i: 0">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="images/forme-1-fixe.webp" /><img
+            src="images/forme-1.webp" alt="" width="480" height="480" />
+        </picture>
+      </label><label class="orbe" for="une-2" style="--i: 1">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="images/forme-2-fixe.webp" /><img
+            src="images/forme-2.webp" alt="" width="480" height="480" />
+        </picture>
+      </label><label class="orbe" for="une-3" style="--i: 2">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="images/forme-3-fixe.webp" /><img
+            src="images/forme-3.webp" alt="" width="480" height="480" />
+        </picture>
+      </label><label class="orbe" for="une-4" style="--i: 3">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="images/forme-4-fixe.webp" /><img
+            src="images/forme-4.webp" alt="" width="480" height="480" />
+        </picture>
+      </label><label class="orbe" for="une-5" style="--i: 4">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="images/forme-5-fixe.webp" /><img
+            src="images/forme-5.webp" alt="" width="480" height="480" />
+        </picture>
+      </label><label class="orbe" for="une-6" style="--i: 5">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="images/forme-6-fixe.webp" /><img
+            src="images/forme-6.webp" alt="" width="480" height="480" />
+        </picture>
+      </label><label class="orbe" for="une-7" style="--i: 6">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="images/forme-7-fixe.webp" /><img
+            src="images/forme-7.webp" alt="" width="480" height="480" />
+        </picture>
+      </label><label class="orbe" for="une-8" style="--i: 7">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="images/forme-8-fixe.webp" /><img
+            src="images/forme-8.webp" alt="" width="480" height="480" />
+        </picture>
+      </label><label class="orbe" for="une-9" style="--i: 8">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="images/forme-9-fixe.webp" /><img
+            src="images/forme-9.webp" alt="" width="480" height="480" />
+        </picture>
+      </label><label class="orbe" for="une-10" style="--i: 9">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="images/forme-10-fixe.webp" /><img
+            src="images/forme-10.webp" alt="" width="480" height="480" />
+        </picture>
+      </label><label class="orbe" for="une-11" style="--i: 10">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="images/forme-11-fixe.webp" /><img
+            src="images/forme-11.webp" alt="" width="480" height="480" />
+        </picture>
+      </label><label class="orbe" for="une-12" style="--i: 11">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="images/forme-12-fixe.webp" /><img
+            src="images/forme-12.webp" alt="" width="480" height="480" />
+        </picture>
+      </label></div>
+    <article class="une m1">
+      <h2 style="--n: 8.6">Claude Opus 5.5</h2>
+      <div class="info">
+        <dl>
+          <div>
+            <dt>Fournisseur</dt>
+            <dd>Anthropic</dd>
+          </div>
+          <div>
+            <dt>Contexte</dt>
+            <dd>1M</dd>
+          </div>
+          <div>
+            <dt>Entrée</dt>
+            <dd>4,00&nbsp;$</dd>
+          </div>
+          <div>
+            <dt>Sortie</dt>
+            <dd>20,00&nbsp;$</dd>
+          </div>
+        </dl>
+        <div class="b"><label class="btn rnd" for="une-12" title="Modèle précédent">←</label><label class="btn rnd"
+            for="une-2" title="Modèle suivant">→</label><a class="btn k" href="#fiche-1">Voir la fiche</a><button
+            type="button" class="btn">Comparer</button></div>
+      </div>
+    </article>
+    <article class="une m2">
+      <h2 style="--n: 6">GPT-6.2 Sol</h2>
+      <div class="info">
+        <dl>
+          <div>
+            <dt>Fournisseur</dt>
+            <dd>OpenAI</dd>
+          </div>
+          <div>
+            <dt>Contexte</dt>
+            <dd>1,05M</dd>
+          </div>
+          <div>
+            <dt>Entrée</dt>
+            <dd>2,00&nbsp;$</dd>
+          </div>
+          <div>
+            <dt>Sortie</dt>
+            <dd>10,00&nbsp;$</dd>
+          </div>
+        </dl>
+        <div class="b"><label class="btn rnd" for="une-1" title="Modèle précédent">←</label><label class="btn rnd"
+            for="une-3" title="Modèle suivant">→</label><a class="btn k" href="#fiche-2">Voir la fiche</a><button
+            type="button" class="btn">Comparer</button></div>
+      </div>
+    </article>
+    <article class="une m3">
+      <h2 style="--n: 8.9">Claude Haiku 4.5</h2>
+      <div class="info">
+        <dl>
+          <div>
+            <dt>Fournisseur</dt>
+            <dd>Anthropic</dd>
+          </div>
+          <div>
+            <dt>Contexte</dt>
+            <dd>200K</dd>
+          </div>
+          <div>
+            <dt>Entrée</dt>
+            <dd>1,00&nbsp;$</dd>
+          </div>
+          <div>
+            <dt>Sortie</dt>
+            <dd>5,00&nbsp;$</dd>
+          </div>
+        </dl>
+        <div class="b"><label class="btn rnd" for="une-2" title="Modèle précédent">←</label><label class="btn rnd"
+            for="une-4" title="Modèle suivant">→</label><a class="btn k" href="#fiche-3">Voir la fiche</a><button
+            type="button" class="btn">Comparer</button></div>
+      </div>
+    </article>
+    <article class="une m4">
+      <h2 style="--n: 8.4">Gemini 4 Argon</h2>
+      <div class="info">
+        <dl>
+          <div>
+            <dt>Fournisseur</dt>
+            <dd>Google</dd>
+          </div>
+          <div>
+            <dt>Contexte</dt>
+            <dd>1,05M</dd>
+          </div>
+          <div>
+            <dt>Entrée</dt>
+            <dd>4,00&nbsp;$</dd>
+          </div>
+          <div>
+            <dt>Sortie</dt>
+            <dd>20,00&nbsp;$</dd>
+          </div>
+        </dl>
+        <div class="b"><label class="btn rnd" for="une-3" title="Modèle précédent">←</label><label class="btn rnd"
+            for="une-5" title="Modèle suivant">→</label><a class="btn k" href="#fiche-4">Voir la fiche</a><button
+            type="button" class="btn">Comparer</button></div>
+      </div>
+    </article>
+    <article class="une m5">
+      <h2 style="--n: 8.6">Mistral Large 4</h2>
+      <div class="info">
+        <dl>
+          <div>
+            <dt>Fournisseur</dt>
+            <dd>Mistral AI</dd>
+          </div>
+          <div>
+            <dt>Contexte</dt>
+            <dd>1,05M</dd>
+          </div>
+          <div>
+            <dt>Entrée</dt>
+            <dd>0,70&nbsp;$</dd>
+          </div>
+          <div>
+            <dt>Sortie</dt>
+            <dd>2,10&nbsp;$</dd>
+          </div>
+        </dl>
+        <div class="b"><label class="btn rnd" for="une-4" title="Modèle précédent">←</label><label class="btn rnd"
+            for="une-6" title="Modèle suivant">→</label><a class="btn k" href="#fiche-5">Voir la fiche</a><button
+            type="button" class="btn">Comparer</button></div>
+      </div>
+    </article>
+    <article class="une m6">
+      <h2 style="--n: 9.4">DeepSeek V4 Pro</h2>
+      <div class="info">
+        <dl>
+          <div>
+            <dt>Fournisseur</dt>
+            <dd>DeepSeek</dd>
+          </div>
+          <div>
+            <dt>Contexte</dt>
+            <dd>1,05M</dd>
+          </div>
+          <div>
+            <dt>Entrée</dt>
+            <dd>1,32&nbsp;$</dd>
+          </div>
+          <div>
+            <dt>Sortie</dt>
+            <dd>3,96&nbsp;$</dd>
+          </div>
+        </dl>
+        <div class="b"><label class="btn rnd" for="une-5" title="Modèle précédent">←</label><label class="btn rnd"
+            for="une-7" title="Modèle suivant">→</label><a class="btn k" href="#fiche-6">Voir la fiche</a><button
+            type="button" class="btn">Comparer</button></div>
+      </div>
+    </article>
+    <article class="une m7">
+      <h2 style="--n: 7.7">Llama 4 Scout</h2>
+      <div class="info">
+        <dl>
+          <div>
+            <dt>Fournisseur</dt>
+            <dd>Meta</dd>
+          </div>
+          <div>
+            <dt>Contexte</dt>
+            <dd>328K</dd>
+          </div>
+          <div>
+            <dt>Entrée</dt>
+            <dd>0,08&nbsp;$</dd>
+          </div>
+          <div>
+            <dt>Sortie</dt>
+            <dd>0,30&nbsp;$</dd>
+          </div>
+        </dl>
+        <div class="b"><label class="btn rnd" for="une-6" title="Modèle précédent">←</label><label class="btn rnd"
+            for="une-8" title="Modèle suivant">→</label><a class="btn k" href="#fiche-7">Voir la fiche</a><button
+            type="button" class="btn">Comparer</button></div>
+      </div>
+    </article>
+    <article class="une m8">
+      <h2 style="--n: 7.1">GPT-5.4 Nano</h2>
+      <div class="info">
+        <dl>
+          <div>
+            <dt>Fournisseur</dt>
+            <dd>OpenAI</dd>
+          </div>
+          <div>
+            <dt>Contexte</dt>
+            <dd>400K</dd>
+          </div>
+          <div>
+            <dt>Entrée</dt>
+            <dd>0,20&nbsp;$</dd>
+          </div>
+          <div>
+            <dt>Sortie</dt>
+            <dd>1,25&nbsp;$</dd>
+          </div>
+        </dl>
+        <div class="b"><label class="btn rnd" for="une-7" title="Modèle précédent">←</label><label class="btn rnd"
+            for="une-9" title="Modèle suivant">→</label><a class="btn k" href="#fiche-8">Voir la fiche</a><button
+            type="button" class="btn">Comparer</button></div>
+      </div>
+    </article>
+    <article class="une m9">
+      <h2 style="--n: 7.3">Gemma 4 31B</h2>
+      <div class="info">
+        <dl>
+          <div>
+            <dt>Fournisseur</dt>
+            <dd>Google</dd>
+          </div>
+          <div>
+            <dt>Contexte</dt>
+            <dd>262K</dd>
+          </div>
+          <div>
+            <dt>Entrée</dt>
+            <dd>0,13&nbsp;$</dd>
+          </div>
+          <div>
+            <dt>Sortie</dt>
+            <dd>0,38&nbsp;$</dd>
+          </div>
+        </dl>
+        <div class="b"><label class="btn rnd" for="une-8" title="Modèle précédent">←</label><label class="btn rnd"
+            for="une-10" title="Modèle suivant">→</label><a class="btn k" href="#fiche-9">Voir la fiche</a><button
+            type="button" class="btn">Comparer</button></div>
+      </div>
+    </article>
+    <article class="une m10">
+      <h2 style="--n: 5.8">Devstral 2</h2>
+      <div class="info">
+        <dl>
+          <div>
+            <dt>Fournisseur</dt>
+            <dd>Mistral AI</dd>
+          </div>
+          <div>
+            <dt>Contexte</dt>
+            <dd>262K</dd>
+          </div>
+          <div>
+            <dt>Entrée</dt>
+            <dd>0,40&nbsp;$</dd>
+          </div>
+          <div>
+            <dt>Sortie</dt>
+            <dd>2,00&nbsp;$</dd>
+          </div>
+        </dl>
+        <div class="b"><label class="btn rnd" for="une-9" title="Modèle précédent">←</label><label class="btn rnd"
+            for="une-11" title="Modèle suivant">→</label><a class="btn k" href="#fiche-10">Voir la fiche</a><button
+            type="button" class="btn">Comparer</button></div>
+      </div>
+    </article>
+    <article class="une m11">
+      <h2 style="--n: 7.2">Grok 4.1 Fast</h2>
+      <div class="info">
+        <dl>
+          <div>
+            <dt>Fournisseur</dt>
+            <dd>xAI</dd>
+          </div>
+          <div>
+            <dt>Contexte</dt>
+            <dd>2M</dd>
+          </div>
+          <div>
+            <dt>Entrée</dt>
+            <dd>0,20&nbsp;$</dd>
+          </div>
+          <div>
+            <dt>Sortie</dt>
+            <dd>0,50&nbsp;$</dd>
+          </div>
+        </dl>
+        <div class="b"><label class="btn rnd" for="une-10" title="Modèle précédent">←</label><label class="btn rnd"
+            for="une-12" title="Modèle suivant">→</label><a class="btn k" href="#fiche-11">Voir la fiche</a><button
+            type="button" class="btn">Comparer</button></div>
+      </div>
+    </article>
+    <article class="une m12">
+      <h2 style="--n: 6.5">Command A</h2>
+      <div class="info">
+        <dl>
+          <div>
+            <dt>Fournisseur</dt>
+            <dd>Cohere</dd>
+          </div>
+          <div>
+            <dt>Contexte</dt>
+            <dd>256K</dd>
+          </div>
+          <div>
+            <dt>Entrée</dt>
+            <dd>2,50&nbsp;$</dd>
+          </div>
+          <div>
+            <dt>Sortie</dt>
+            <dd>10,00&nbsp;$</dd>
+          </div>
+        </dl>
+        <div class="b"><label class="btn rnd" for="une-11" title="Modèle précédent">←</label><label class="btn rnd"
+            for="une-1" title="Modèle suivant">→</label><a class="btn k" href="#fiche-12">Voir la fiche</a><button
+            type="button" class="btn">Comparer</button></div>
+      </div>
+    </article>
+    <div class="pg" aria-hidden="true"><label class="m1" for="une-1" title="Claude Opus 5.5"></label><label class="m2"
+        for="une-2" title="GPT-6.2 Sol"></label><label class="m3" for="une-3" title="Claude Haiku 4.5"></label><label
+        class="m4" for="une-4" title="Gemini 4 Argon"></label><label class="m5" for="une-5"
+        title="Mistral Large 4"></label><label class="m6" for="une-6" title="DeepSeek V4 Pro"></label><label class="m7"
+        for="une-7" title="Llama 4 Scout"></label><label class="m8" for="une-8" title="GPT-5.4 Nano"></label><label
+        class="m9" for="une-9" title="Gemma 4 31B"></label><label class="m10" for="une-10"
+        title="Devstral 2"></label><label class="m11" for="une-11" title="Grok 4.1 Fast"></label><label class="m12"
+        for="une-12" title="Command A"></label></div>
+  </section>
 
 
-<section class="cat w">
-  <div class="bar">
-    <h1>12 modèles</h1>
-    <app-filter-bar />
-  </div>
+  <section class="cat w">
+    <div class="bar">
+      <h1>{{ filter().length }} {{ filter().length > 1 ? 'modèles' : 'modèle' }}</h1>
+      <app-filter-bar (searchChange)="search.set($event)" (providerChange)="provider.set($event)" />
+    </div>
 
-  <app-model-list [models]="models()" />
-
-  <p class="note">Prix en dollars par million de tokens.</p>
-</section>
+    @if (models().length > 0 && filter().length === 0) {
+    <p>Aucun modèle ne correspond à ta recherche.</p>
+    } @else {
+    <app-model-list [models]="filter()" />
+    <p class="note">Prix en dollars par million de tokens.</p>
+    }
+  </section>
 </div>
