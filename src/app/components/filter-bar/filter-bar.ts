@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, output } from '@angular/core';
 
 @Component({
   selector: 'app-filter-bar',
@@ -6,4 +6,7 @@ import { Component } from '@angular/core';
   templateUrl: './filter-bar.html',
   styleUrl: './filter-bar.css',
 })
-export class FilterBar {}
+export class FilterBar {
+  searchChange = output<string>();
+providerChange = output<string>();
+}
