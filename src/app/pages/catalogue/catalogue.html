@@ -405,7 +405,9 @@
       <app-filter-bar (searchChange)="search.set($event)" (providerChange)="provider.set($event)" />
     </div>
 
-    @if (models().length > 0 && filter().length === 0) {
+    @if (error()) {
+    <p role="alert">L’API ne répond pas.</p>
+    } @else if (models().length > 0 && filter().length === 0) {
     <p>Aucun modèle ne correspond à ta recherche.</p>
     } @else {
     <app-model-list [models]="filter()" />
