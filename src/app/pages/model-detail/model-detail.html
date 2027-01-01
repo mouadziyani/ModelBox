@@ -1,1 +1,55 @@
-<p>model-detail works!</p>
+@if (model(); as m) {
+<section [class]="'w fiche m' + m.id">
+    <div>
+        <a class="back" routerLink="/"><span aria-hidden="true">←</span> Retour</a>
+        <div class="o">
+            <picture>
+                <source media="(prefers-reduced-motion: reduce)" [srcset]="'images/forme-' + m.id + '-fixe.webp'" />
+                <img [src]="'images/forme-' + m.id + '.webp'" alt="" width="480" height="480" />
+            </picture>
+        </div>
+    </div>
+
+    <div>
+        <p class="four">{{ m.provider }}</p>
+        <h1>{{ m.name }}</h1>
+        <p class="lead">{{ m.description }}</p>
+
+        <dl class="spec">
+            <div class="big">
+                <dt>Contexte</dt>
+                <dd>{{ m.contextWindow }}</dd>
+            </div>
+            <div class="big">
+                <dt>Entrée / 1M</dt>
+                <dd>{{ m.inputPrice }}</dd>
+            </div>
+            <div class="big">
+                <dt>Sortie / 1M</dt>
+                <dd>{{ m.outputPrice }}</dd>
+            </div>
+            <div>
+                <dt>Date de sortie</dt>
+                <dd>{{ m.releaseDate }}</dd>
+            </div>
+            <div>
+                <dt>Type</dt>
+                <dd>{{ m.type }}</dd>
+            </div>
+            <div>
+                <dt>Statut</dt>
+                <dd>{{ m.status }}</dd>
+            </div>
+        </dl>
+
+        <div class="act">
+            <button type="button" class="btn" [attr.aria-pressed]="compare.isSelected(m.id)"
+                [disabled]="compare.isFull() && !compare.isSelected(m.id)" (click)="compare.toggle(m)">
+                {{ compare.isSelected(m.id) ? 'Retirer' : 'Comparer' }}
+            </button>
+        </div>
+    </div>
+</section>
+} @else {
+<p class="w">Chargement…</p>
+}
