@@ -1,4 +1,5 @@
-import { Component, output } from '@angular/core';
+import { Component, input, output, signal } from '@angular/core';
+import { Provider } from '../../models/provider';
 
 @Component({
   selector: 'app-filter-bar',
@@ -7,6 +8,7 @@ import { Component, output } from '@angular/core';
   styleUrl: './filter-bar.css',
 })
 export class FilterBar {
+  providers = input.required<Provider[]>();
   searchChange = output<string>();
-providerChange = output<string>();
+  providerChange = output<string>();
 }
