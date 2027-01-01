@@ -1,4 +1,4 @@
-<article class="card m1">
+<article [class]="'card m' + model().id">
     <div class="o">
         <picture>
             <source media="(prefers-reduced-motion: reduce)" [srcset]="'images/forme-' + model().id + '-fixe.webp'" />
@@ -6,8 +6,8 @@
         </picture>
     </div>
 
-    <h3><a routerLink="/models/1">{{model().name}}</a></h3>
-    <p>{{model().provider}}</p>
+    <h3><a [routerLink]="['/models', model().id]">{{ model().name }}</a></h3>
+    <p>{{ model().provider }}, {{ model().type }}</p>
 
     <dl>
         <div>
