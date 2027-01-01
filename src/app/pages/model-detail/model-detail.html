@@ -18,11 +18,11 @@
         <dl class="spec">
             <div class="big">
                 <dt>Contexte</dt>
-                <dd>{{ m.contextWindow }}</dd>
+                <dd>{{ m.contextWindow | contexte}}</dd>
             </div>
             <div class="big">
                 <dt>Entrée / 1M</dt>
-                <dd>{{ m.inputPrice }}</dd>
+                <dd>{{ m.inputPrice | currency : 'USD'}}</dd>
             </div>
             <div class="big">
                 <dt>Sortie / 1M</dt>
@@ -30,7 +30,7 @@
             </div>
             <div>
                 <dt>Date de sortie</dt>
-                <dd>{{ m.releaseDate }}</dd>
+                <dd>{{ m.releaseDate | date : 'dd/MM/yyyy'}}</dd>
             </div>
             <div>
                 <dt>Type</dt>
@@ -50,6 +50,8 @@
         </div>
     </div>
 </section>
-} @else {
+} @else if (error()) {
+<p class="w" role="alert">Impossible de charger ce modèle.</p>
+}@else {
 <p class="w">Chargement…</p>
 }
