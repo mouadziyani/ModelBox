@@ -2,28 +2,17 @@
   <!-- recherche -->
   <label for="q">
     Rechercher
-    <input
-      #q
-      id="q"
-      type="search"
-      placeholder="Nom ou fournisseur"
-      autocomplete="off"
-      (input)="searchChange.emit(q.value)"
-    />
+    <input #q id="q" type="search" placeholder="Nom ou fournisseur" autocomplete="off"
+      (input)="searchChange.emit(q.value)" />
   </label>
 
   <label for="prov">
     Fournisseur
     <select #p id="prov" (change)="providerChange.emit(p.value)">
       <option value="">Tous</option>
-      <option>Anthropic</option>
-      <option>Cohere</option>
-      <option>DeepSeek</option>
-      <option>Google</option>
-      <option>Meta</option>
-      <option>Mistral AI</option>
-      <option>OpenAI</option>
-      <option>xAI</option>
+      @for (item of providers(); track item.id) {
+      <option [value]="item.name">{{ item.name }}</option>
+      }
     </select>
   </label>
 </div>
